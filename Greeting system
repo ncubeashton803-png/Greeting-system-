@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+time = input("What time of day is it? (morning/afternoon/evening): ").lower()
+
+if time == "morning":
+    print(f"Good morning, {name}!")
+elif time == "afternoon":
+    print(f"Good afternoon, {name}!")
+elif time == "evening":
+    print(f"Good evening, {name}!")
+else:
+    print(f"Hello, {name}! Nice to meet you.")
